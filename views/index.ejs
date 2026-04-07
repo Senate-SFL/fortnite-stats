@@ -1,0 +1,21 @@
+<%- include('partials/header.ejs') %>
+
+<body>
+    <section class="main-cont flex-center-top">
+        <div class="main-header flex-center">
+                FORTNITE STATS
+        </div>
+        <div class="card-cont">
+            <div class="card-body flex-center">
+                <form action="/player_stats" method="POST">
+                    <label for="username" class="username-label">Username: </label>
+                    <input type="text" class="username-input-box" name="userName">
+                    <button type="submit" class="username-input-submit" name="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</body>
+
+
+<%- include("partials/footer.ejs") %>

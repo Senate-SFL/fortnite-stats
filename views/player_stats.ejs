@@ -1,0 +1,56 @@
+<%- include('partials/header.ejs') %>
+
+<body>
+    <section class="main-cont-2 flex-center">
+        <div class="main-stat-cont">
+            <div class="main-stat-user-left flex-center" id="user">
+                <%= user %> <span style="font-size: 28px; margin-left: 50px; color: rgb(56, 56, 56);">(Elim totals)</span><br />
+            </div>
+            <div class="main-stat-user-right flex-center">
+                <form action="/" method="get">
+                    <button class="button-back flex-center" type="submit">BACK</button>
+                </form>
+            </div>
+            <div class="main-stat-solo">
+                <div class="main-stat-header-solo flex-center">
+                    SOLO
+                </div>
+                <div class="main-stat-body-solo flex-center">
+                    <%= solo %>
+                </div>
+            </div>
+            <div class="main-stat-duo">
+                <div class="main-stat-header-duo flex-center">
+                    DUO
+                </div>
+                <div class="main-stat-body-duo flex-center">
+                    <%= duo %>
+                </div>
+            </div>
+            <div class="main-stat-trio">
+                <div class="main-stat-header-trio flex-center">
+                    TRIO
+                </div>
+                <div class="main-stat-body-trio flex-center">
+                    NO TRIO INFO TO DISPLAY :(
+                </div>
+            </div>
+            <div class="main-stat-squad">
+                <div class="main-stat-header-squad flex-center">
+                    SQUAD
+                </div>
+                <div class="main-stat-body-squad flex-center">
+                    <%= squad %>
+                </div>
+            </div>
+            <div class="main-stat-total-kills flex-center">
+                <%= totalKills %>
+            </div>
+            <div class="main-stat-total-kd flex-center">
+                <%= totalKD %>
+            </div>
+        </div>
+    </section>
+</body>
+
+<%- include("partials/footer.ejs") %>
